@@ -41,7 +41,7 @@
 
 .brand-name {
   color: #ecf1ed;
-  font-size: 19px;
+  font-size: 28px;
   font-weight: 720;
   letter-spacing: -0.8px;
 }
@@ -54,7 +54,7 @@
 .sidebar-label {
   margin: 0 10px 12px;
   color: #69797b;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 750;
   letter-spacing: 1.35px;
 }
@@ -76,7 +76,7 @@
   border: 0;
   border-radius: 6px;
   font: inherit;
-  font-size: 12px;
+  font-size: 17px;
   text-align: left;
   text-decoration: none;
   cursor: pointer;
@@ -153,14 +153,14 @@
 .aircraft-info strong,
 .pilot-info strong {
   color: #e0e8e3;
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 600;
 }
 
 .aircraft-info small,
 .pilot-info small {
   color: #7f9090;
-  font-size: 9px;
+  font-size: 13px;
 }
 
 .sidebar-spacer {
@@ -178,7 +178,7 @@
   background: #1b2928;
   border: 1px solid #2d4039;
   border-radius: 6px;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.5px;
 }
@@ -193,7 +193,7 @@
 
 .offline-card small {
   color: #71847b;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.7px;
 }
@@ -213,14 +213,14 @@
   color: #e1ece0;
   background: #48594f;
   border-radius: 50%;
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 600;
 }
 
 .sidebar-version {
   margin: 13px 10px 0;
   color: #617173;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 650;
   letter-spacing: 1px;
 }
@@ -254,21 +254,21 @@
   align-items: center;
   gap: 10px;
   color: #8d9996;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 650;
   letter-spacing: 0.65px;
 }
 
 .breadcrumb strong {
   color: #354448;
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 600;
   letter-spacing: 0;
 }
 
 .breadcrumb-slash {
   color: #c3cbc4;
-  font-size: 13px;
+  font-size: 19px;
 }
 
 .topbar-actions {
@@ -283,7 +283,7 @@
   align-items: center;
   gap: 7px;
   color: #6f8379;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.65px;
 }
@@ -311,7 +311,7 @@
   border: 1px solid #e1e9df;
   border-radius: 5px;
   font: inherit;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.45px;
 }
@@ -339,7 +339,7 @@
   align-items: center;
   gap: 8px;
   color: #87958f;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 1.35px;
 }
@@ -357,7 +357,7 @@
 .page-heading h1 {
   margin: 7px 0 3px;
   color: #253438;
-  font-size: 30px;
+  font-size: 43px;
   font-weight: 550;
   letter-spacing: -1.35px;
   line-height: 1.1;
@@ -369,7 +369,7 @@
 
 .page-heading p {
   color: #84918d;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 .environment-toolbar {
@@ -390,7 +390,7 @@
 
 .select-field > span:first-child {
   color: #99a59f;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.9px;
 }
@@ -402,7 +402,7 @@
   border: 0;
   outline: 0;
   font: inherit;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 600;
 }
 
@@ -423,7 +423,7 @@
 }
 
 .weather-select-value select {
-  font-size: 9px;
+  font-size: 13px;
   text-transform: capitalize;
 }
 
@@ -463,13 +463,13 @@
 
 .environment-summary strong {
   color: #53665b;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.55px;
 }
 
 .environment-summary small {
   color: #98a39d;
-  font-size: 7px;
+  font-size: 11px;
 }
 
 .environment-slider {
@@ -482,7 +482,7 @@
 
 .environment-slider > span {
   color: #8f9b95;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.45px;
 }
@@ -495,7 +495,7 @@
 .environment-slider strong {
   min-width: 38px;
   color: #56665e;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 650;
   white-space: nowrap;
 }
@@ -550,7 +550,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.9px;
 }
@@ -576,7 +576,7 @@
 
 .scene-weather strong {
   color: #52635a;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 650;
 }
 
@@ -646,7 +646,7 @@
 
 .compass-overlay > span {
   color: #c3d0c3;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.8px;
 }
@@ -656,7 +656,7 @@
 }
 
 .compass-overlay strong {
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 650;
 }
 
@@ -669,7 +669,7 @@
 .flight-readout > span {
   display: block;
   color: #c2cec2;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.8px;
 }
@@ -677,7 +677,7 @@
 .flight-readout > strong {
   display: block;
   margin: 3px 0 6px;
-  font-size: 16px;
+  font-size: 23px;
   font-weight: 500;
   letter-spacing: -0.3px;
   line-height: 1;
@@ -685,7 +685,7 @@
 
 .flight-readout > strong small {
   color: #c2cec2;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 600;
 }
 
@@ -709,7 +709,7 @@
   background: rgba(26, 42, 42, 0.52);
   border: 1px solid rgba(227, 236, 224, 0.16);
   border-radius: 4px;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.65px;
   white-space: nowrap;
@@ -774,13 +774,13 @@
 }
 
 .scene-caption strong {
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 600;
 }
 
 .scene-caption small {
   color: #d2ded2;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.6px;
 }
@@ -794,7 +794,7 @@
   align-items: center;
   gap: 5px;
   color: #dce5dc;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.55px;
   text-shadow: 0 1px 5px rgba(23, 32, 30, 0.7);
@@ -811,7 +811,7 @@
   background: rgba(142, 83, 40, 0.9);
   border: 1px solid rgba(255, 239, 205, 0.3);
   border-radius: 4px;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.8px;
   transform: translateX(-50%);
@@ -840,7 +840,7 @@
 
 .control-label {
   color: #8c9993;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.8px;
 }
@@ -861,7 +861,7 @@
   border: 0;
   border-radius: 3px;
   font: inherit;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 600;
 }
 
@@ -883,7 +883,7 @@
   border: 1px solid #e3e9e2;
   border-radius: 5px;
   font: inherit;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.45px;
 }
@@ -935,7 +935,7 @@
 .panel-kicker,
 .instrument-title {
   color: #98a49e;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.85px;
 }
@@ -943,7 +943,7 @@
 .controls-heading h2 {
   margin: 3px 0 0;
   color: #34443e;
-  font-size: 14px;
+  font-size: 20px;
   font-weight: 600;
   letter-spacing: -0.25px;
 }
@@ -953,7 +953,7 @@
   align-items: center;
   gap: 5px;
   color: #8f9b96;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.55px;
 }
@@ -982,21 +982,21 @@
 
 .control-readout label {
   color: #8c9993;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.75px;
 }
 
 .control-readout strong {
   color: #41534a;
-  font-size: 17px;
+  font-size: 24px;
   font-weight: 550;
 }
 
 .control-readout small {
   margin-left: 2px;
   color: #8d9b93;
-  font-size: 8px;
+  font-size: 12px;
 }
 
 .throttle-control input,
@@ -1014,7 +1014,7 @@
   display: flex;
   justify-content: space-between;
   color: #a0aaa4;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.55px;
 }
@@ -1076,7 +1076,7 @@
   bottom: 7px;
   left: 0;
   color: #95a29a;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.55px;
   text-align: center;
@@ -1115,7 +1115,7 @@
 .switch-button > span {
   overflow: hidden;
   color: #98a49e;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.55px;
   text-overflow: ellipsis;
@@ -1124,7 +1124,7 @@
 
 .switch-button strong {
   color: #56655c;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 650;
 }
 
@@ -1156,7 +1156,7 @@
 
 .keyboard-hint {
   color: #93a099;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.45px;
 }
@@ -1187,7 +1187,7 @@ kbd {
   background: transparent;
   border: 0;
   font: inherit;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.4px;
 }
@@ -1222,7 +1222,7 @@ kbd {
   align-items: center;
   gap: 7px;
   color: #6f8175;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.65px;
 }
@@ -1233,7 +1233,7 @@ kbd {
 
 .map-coordinate {
   color: #9aa69f;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.55px;
 }
@@ -1243,7 +1243,7 @@ kbd {
   color: #6f9174;
   background: #f0f5ed;
   border-radius: 3px;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.55px;
 }
@@ -1275,21 +1275,21 @@ kbd {
 .report-stat > span,
 .report-score > span {
   color: #97a39c;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.7px;
 }
 
 .summary-metric > strong {
   color: #35463e;
-  font-size: 18px;
+  font-size: 26px;
   font-weight: 550;
   letter-spacing: -0.45px;
 }
 
 .summary-metric > strong small {
   color: #829087;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 650;
 }
 
@@ -1330,7 +1330,7 @@ kbd {
   color: #6f8c74;
   background: #e9f1e7;
   border-radius: 3px;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.4px;
 }
@@ -1338,7 +1338,7 @@ kbd {
 .atc-callout p {
   margin: 0;
   color: #738078;
-  font-size: 8px;
+  font-size: 12px;
   line-height: 1.45;
 }
 
@@ -1355,7 +1355,7 @@ kbd {
   align-items: center;
   gap: 6px;
   color: #91a098;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.6px;
 }
@@ -1369,13 +1369,13 @@ kbd {
   display: block;
   margin: 8px 0 3px;
   color: #4a5e51;
-  font-size: 17px;
+  font-size: 24px;
   font-weight: 550;
 }
 
 .traffic-summary > strong small {
   color: #8d9a92;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 650;
 }
 
@@ -1383,7 +1383,7 @@ kbd {
 .mission-quick-link p {
   margin: 0;
   color: #97a29b;
-  font-size: 7px;
+  font-size: 11px;
   line-height: 1.45;
 }
 
@@ -1391,7 +1391,7 @@ kbd {
   display: block;
   margin: 7px 0 3px;
   color: #46574e;
-  font-size: 10px;
+  font-size: 14px;
   font-weight: 650;
 }
 
@@ -1404,7 +1404,7 @@ kbd {
   border: 1px solid #e2eadf;
   border-radius: 4px;
   font: inherit;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.55px;
 }
@@ -1422,7 +1422,7 @@ kbd {
   gap: 10px;
   margin: 13px 2px 19px;
   color: #97a39c;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.65px;
 }
@@ -1482,7 +1482,7 @@ kbd {
 
 .instrument-title {
   width: 100%;
-  font-size: 6px;
+  font-size: 11px;
 }
 
 .vertical-scale {
@@ -1528,7 +1528,7 @@ kbd {
 .vertical-instrument > strong,
 .digital-instrument > strong {
   color: #41534a;
-  font-size: 16px;
+  font-size: 23px;
   font-weight: 550;
   letter-spacing: -0.35px;
 }
@@ -1537,7 +1537,7 @@ kbd {
 .digital-instrument > strong small {
   margin-left: 3px;
   color: #84928a;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 650;
 }
 
@@ -1624,7 +1624,7 @@ kbd {
 
 .instrument-caption {
   color: #96a29b;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.4px;
 }
@@ -1638,7 +1638,7 @@ kbd {
 }
 
 .digital-instrument > strong.mode-value {
-  font-size: 12px;
+  font-size: 17px;
   letter-spacing: 0.4px;
 }
 
@@ -1653,7 +1653,7 @@ kbd {
 }
 
 .fuel-instrument > strong {
-  font-size: 14px;
+  font-size: 20px;
 }
 
 .fuel-bar {
@@ -1681,7 +1681,7 @@ kbd {
   align-items: center;
   gap: 5px;
   color: #729078;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.5px;
 }
@@ -1707,7 +1707,7 @@ kbd {
   padding-top: 7px;
   color: #98a49d;
   border-top: 1px solid #edf0ec;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.65px;
 }
@@ -1728,7 +1728,7 @@ kbd {
   gap: 7px 12px;
   padding: 10px 12px 0;
   color: #788a7e;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 700;
 }
 
@@ -1842,7 +1842,7 @@ kbd {
   background: rgba(255, 255, 255, 0.9);
   border: 1px solid #e2e9df;
   border-radius: 4px;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.5px;
 }
@@ -1870,7 +1870,7 @@ kbd {
   align-items: center;
   gap: 4px;
   color: #89968e;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.45px;
 }
@@ -1897,14 +1897,14 @@ kbd {
 .plan-route-button {
   margin: 0 0 0 auto;
   padding: 6px 7px;
-  font-size: 6px;
+  font-size: 11px;
 }
 
 .map-disclaimer {
   margin: 0;
   padding: 0 12px 11px;
   color: #7d8b81;
-  font-size: 9px;
+  font-size: 13px;
   line-height: 1.4;
 }
 
@@ -1938,14 +1938,14 @@ kbd {
 
 .mission-active-banner > div:nth-child(2) > span {
   color: #94a299;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.6px;
 }
 
 .mission-active-banner > div:nth-child(2) > strong {
   color: #4f6855;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 650;
 }
 
@@ -1955,7 +1955,7 @@ kbd {
   gap: 4px;
   margin-left: auto;
   color: #839387;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 650;
 }
 
@@ -1967,7 +1967,7 @@ kbd {
 }
 
 .mission-result {
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.35px;
 }
@@ -2008,7 +2008,7 @@ kbd {
 .mission-number {
   padding-top: 6px;
   color: #a0aaa4;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.4px;
 }
@@ -2029,14 +2029,14 @@ kbd {
 
 .mission-copy > strong {
   color: #405148;
-  font-size: 9px;
+  font-size: 13px;
   font-weight: 700;
 }
 
 .mission-copy > p {
   margin: 3px 0 7px;
   color: #87948c;
-  font-size: 7px;
+  font-size: 11px;
   line-height: 1.45;
 }
 
@@ -2051,7 +2051,7 @@ kbd {
   align-items: center;
   gap: 3px;
   color: #92a098;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.35px;
 }
@@ -2063,7 +2063,7 @@ kbd {
   border: 1px solid #607d66;
   border-radius: 4px;
   font: inherit;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.55px;
 }
@@ -2088,7 +2088,7 @@ kbd {
 .mission-disclaimer {
   margin: 7px 13px 12px;
   color: #9aa49e;
-  font-size: 7px;
+  font-size: 11px;
   line-height: 1.5;
 }
 
@@ -2107,7 +2107,7 @@ kbd {
   background: transparent;
   border: 0;
   font: inherit;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.45px;
 }
@@ -2133,7 +2133,7 @@ kbd {
 
 .empty-logbook strong {
   color: #63736a;
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -2141,7 +2141,7 @@ kbd {
   max-width: 230px;
   margin: 0;
   color: #96a199;
-  font-size: 8px;
+  font-size: 12px;
   line-height: 1.5;
 }
 
@@ -2165,7 +2165,7 @@ kbd {
   color: #68866d;
   background: #eef4ec;
   border-radius: 3px;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.4px;
 }
@@ -2184,7 +2184,7 @@ kbd {
 .report-main > strong {
   overflow: hidden;
   color: #4b5c53;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 650;
   text-overflow: ellipsis;
   text-transform: capitalize;
@@ -2193,7 +2193,7 @@ kbd {
 
 .report-main > span {
   color: #9aa59f;
-  font-size: 6px;
+  font-size: 11px;
 }
 
 .report-stat,
@@ -2205,7 +2205,7 @@ kbd {
 .report-stat > strong,
 .report-score > strong {
   color: #596a60;
-  font-size: 8px;
+  font-size: 12px;
   font-weight: 650;
 }
 
@@ -2234,7 +2234,7 @@ kbd {
   gap: 4px;
   padding: 6px;
   font: inherit;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.3px;
 }
@@ -2263,14 +2263,14 @@ kbd {
 
 .replay-title > span {
   color: #93a198;
-  font-size: 6px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.6px;
 }
 
 .replay-title > strong {
   color: #56675d;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 600;
 }
 
@@ -2285,7 +2285,7 @@ kbd {
 
 .replay-time {
   color: #718177;
-  font-size: 7px;
+  font-size: 11px;
   font-weight: 650;
 }
 
@@ -2304,7 +2304,7 @@ kbd {
   border: 1px solid #3b5245;
   border-radius: 6px;
   box-shadow: 0 8px 24px rgba(25, 39, 32, 0.18);
-  font-size: 9px;
+  font-size: 13px;
   line-height: 1.4;
   opacity: 0;
   pointer-events: none;
@@ -2329,7 +2329,7 @@ kbd {
   color: #c3d1c2;
   background: transparent;
   border: 0;
-  font-size: 17px;
+  font-size: 24px;
   line-height: 1;
 }
 
@@ -2488,7 +2488,7 @@ kbd {
   }
 
   .page-heading h1 {
-    font-size: 26px;
+    font-size: 37px;
   }
 
   .environment-toolbar {
@@ -2557,11 +2557,11 @@ kbd {
 
   .breadcrumb {
     gap: 6px;
-    font-size: 8px;
+    font-size: 12px;
   }
 
   .breadcrumb strong {
-    font-size: 9px;
+    font-size: 13px;
   }
 
   .topbar-actions {
@@ -2596,15 +2596,15 @@ kbd {
   }
 
   .page-heading h1 {
-    font-size: 23px;
+    font-size: 34px;
   }
 
   .page-heading p {
-    font-size: 8px;
+    font-size: 12px;
   }
 
   .eyebrow {
-    font-size: 6px;
+    font-size: 11px;
   }
 
   .environment-toolbar {
@@ -2618,7 +2618,7 @@ kbd {
   }
 
   .select-field select {
-    font-size: 7px;
+    font-size: 11px;
   }
 
   .weather-select {
@@ -2647,12 +2647,12 @@ kbd {
   }
 
   .environment-slider > span {
-    font-size: 6px;
+    font-size: 11px;
   }
 
   .environment-slider strong {
     min-width: 32px;
-    font-size: 7px;
+    font-size: 11px;
   }
 
   .scene-topline {
@@ -2662,7 +2662,7 @@ kbd {
 
   .scene-live {
     gap: 5px;
-    font-size: 6px;
+    font-size: 11px;
   }
 
   .scene-weather {
@@ -2670,7 +2670,7 @@ kbd {
   }
 
   .scene-weather strong {
-    font-size: 7px;
+    font-size: 11px;
   }
 
   .scene-viewport {
@@ -2693,7 +2693,7 @@ kbd {
   }
 
   .flight-readout > strong {
-    font-size: 13px;
+    font-size: 19px;
   }
 
   .scene-caption {
@@ -2703,18 +2703,18 @@ kbd {
   }
 
   .scene-caption strong {
-    font-size: 8px;
+    font-size: 12px;
   }
 
   .scene-caption small {
-    font-size: 5px;
+    font-size: 11px;
   }
 
   .scene-hint {
     bottom: 46px;
     gap: 5px;
     padding: 6px;
-    font-size: 5px;
+    font-size: 11px;
   }
 
   .scene-traffic-badge {
@@ -2738,20 +2738,20 @@ kbd {
 
   .camera-option {
     padding: 5px 6px;
-    font-size: 6px;
+    font-size: 11px;
   }
 
   .reset-view,
   .start-flight-button {
     padding: 6px;
-    font-size: 6px;
+    font-size: 11px;
   }
 
   .webxr-entry {
     top: 8px !important;
     right: 8px !important;
     padding: 5px 6px !important;
-    font-size: 6px !important;
+    font-size: 11px !important;
   }
 
   .flight-controls-panel {
@@ -2783,11 +2783,11 @@ kbd {
   }
 
   .switch-button > span {
-    font-size: 5px;
+    font-size: 11px;
   }
 
   .switch-button strong {
-    font-size: 7px;
+    font-size: 11px;
   }
 
   .controls-footer {
@@ -2798,7 +2798,7 @@ kbd {
   .keyboard-hint {
     max-width: 160px;
     flex-wrap: wrap;
-    font-size: 5px;
+    font-size: 11px;
   }
 
   .keyboard-hint > span {
@@ -2812,13 +2812,13 @@ kbd {
   .subtle-action,
   .end-flight-button {
     padding: 4px;
-    font-size: 6px;
+    font-size: 11px;
   }
 
   .workspace-footer {
     flex-wrap: wrap;
     justify-content: flex-start;
-    font-size: 6px;
+    font-size: 11px;
   }
 
   .cockpit-grid {
